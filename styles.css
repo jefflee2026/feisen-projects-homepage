@@ -211,6 +211,43 @@ p { margin: 0 0 1em; }
 .steps h3 { font-size: 1.05rem; }
 .steps p { color: var(--muted); margin: 0; font-size: 0.95rem; }
 
+/* Guides */
+.guides-grid { grid-template-columns: 1fr; }
+@media (min-width: 640px) {
+  .guides-grid { grid-template-columns: 1fr 1fr; }
+}
+.guides-grid h3 a { color: var(--text); text-decoration: none; }
+.guides-grid h3 a:hover { color: var(--amber); }
+.guides-grid .card p { margin-bottom: 0.8em; }
+.guides-grid .card p:last-child { margin-bottom: 0; }
+
+/* Article pages */
+.article { padding: 56px 20px 72px; max-width: 780px; }
+.article h1 { margin-bottom: 0.5em; }
+.article h2 { margin-top: 1.8em; }
+.article ul { margin: 0 0 1em; padding-left: 1.3em; color: var(--text); }
+.article li { margin-bottom: 0.5em; }
+.article li::marker { color: var(--amber); }
+.faq {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px 24px 8px;
+  margin-top: 40px;
+}
+.faq h2 { margin-top: 0; }
+.faq h3 { font-size: 1.05rem; margin-bottom: 0.3em; }
+.faq p { color: var(--muted); }
+.article-cta {
+  margin-top: 36px;
+  padding: 24px;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.article-cta p { margin-bottom: 16px; }
+.article-back { margin-top: 28px; font-size: 0.95rem; }
+
 /* Contact */
 .contact { text-align: left; }
 .contact-inner { max-width: 860px; }
