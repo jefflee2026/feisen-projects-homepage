@@ -2,7 +2,7 @@
 
 Official homepage for **Feisen Projects**: whole-project fit-out from Foshan, China.
 
-Live site: https://jefflee2026.github.io/feisen-projects-homepage/
+Live site: https://feisenprojects.com/
 
 ## What this site is
 
@@ -17,7 +17,7 @@ project + sourcing in Foshan), 5-step process, contact.
 - Luminous birch is NOT presented as a Feisen exclusive.
 - Photos: MIRROR store, partner materials and Foshan sourcing scenes only.
   Market photos are captioned as sourcing scenes, never as Feisen products.
-- Target market stated on the page: Malaysia first, English.
+- Target market: worldwide; Malaysia first for ad testing, English.
 
 ## Deploy
 
