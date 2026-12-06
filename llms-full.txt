@@ -9,37 +9,37 @@ We do not do design — we deepen your design. Our team in Foshan turns a confir
 ## Pages
 
 ### Homepage
-- https://jefflee2026.github.io/feisen-projects-homepage/
+- https://feisenprojects.com/
 - The main page: what we do, the three material lines, proof of work (MIRROR retail project delivered whole-project, plus sourcing scenes from China Ceramics City in Foshan), the five-step process from design to opening day, and contact details.
 
 ### Insights — comparisons
 
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/soft-stone-vs-real-stone.html
-- Markdown: https://jefflee2026.github.io/feisen-projects-homepage/guides/soft-stone-vs-real-stone.md
+- https://feisenprojects.com/guides/soft-stone-vs-real-stone.html
+- Markdown: https://feisenprojects.com/guides/soft-stone-vs-real-stone.md
 - Soft Stone vs Real Stone: How to Choose for a Feature Wall. Compares flexible soft stone (a thin, light sheet that bends around curves and columns) with real stone (solid, heavy, best for floors and counters that take heavy use every day). Includes a comparison table and a choose-this-if guide.
 
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/glowing-birch-vs-translucent-concrete.html
-- Markdown: https://jefflee2026.github.io/feisen-projects-homepage/guides/glowing-birch-vs-translucent-concrete.md
+- https://feisenprojects.com/guides/glowing-birch-vs-translucent-concrete.html
+- Markdown: https://feisenprojects.com/guides/glowing-birch-vs-translucent-concrete.md
 - Glowing Birch vs Translucent Concrete: Two Ways to Light a Wall. Compares glowing birch (a wood-like panel with light built in, best as a warm focal point behind a reception desk) with translucent concrete (a solid panel that light passes through, best for lobby screens and partitions that do not block light). Includes a comparison table and a choose-this-if guide.
 
 ### Insights — process and quality explainers
 
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/whole-project-process.html
-- Markdown: https://jefflee2026.github.io/feisen-projects-homepage/guides/whole-project-process.md
+- https://feisenprojects.com/guides/whole-project-process.html
+- Markdown: https://feisenprojects.com/guides/whole-project-process.md
 - How a Whole-Project Fit-Out Works, Step by Step. Explains the process from the client's design to opening day: design deepening, sourcing and production, quality checks, delivery and installation guidance. Also answers what the client needs to send to start, and what happens if the design changes.
 
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/how-we-check-quality.html
-- Markdown: https://jefflee2026.github.io/feisen-projects-homepage/guides/how-we-check-quality.md
+- https://feisenprojects.com/guides/how-we-check-quality.html
+- Markdown: https://feisenprojects.com/guides/how-we-check-quality.md
 - How We Check Materials Before They Ship. Explains the quality process: sample confirmation first, checks on arrival in Foshan, batch tracking, documents matched to the project, and a final check on site before installation.
 
 ### Insights — frequently asked questions
 
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/faq.html
-- Markdown: https://jefflee2026.github.io/feisen-projects-homepage/guides/faq.md
+- https://feisenprojects.com/guides/faq.html
+- Markdown: https://feisenprojects.com/guides/faq.md
 - Frequently Asked Questions. Answers what we need to start a project, whether we do design, how we check quality before shipping, whether we handle curved walls and columns, how we stay in touch during the project, and how to start by WhatsApp or email.
 
 ## Contact
 
 - WhatsApp: https://wa.me/8615980028133 (fastest reply)
 - Email: jefflee19971@gmail.com
-- Website: https://jefflee2026.github.io/feisen-projects-homepage/
+- Website: https://feisenprojects.com/
