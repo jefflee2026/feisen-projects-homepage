@@ -12,11 +12,11 @@ No. You bring a design confirmed with your designer, and we deepen it for produc
 
 ## How do you check quality before shipping?
 
-We confirm the sample first, check the materials when they arrive with us in Foshan, track every order by batch, match the documents your project needs, and re-check on site before installation. Anything that does not match the approved sample is flagged before it is packed. Read the full guide to our quality checks: https://jefflee2026.github.io/feisen-projects-homepage/guides/how-we-check-quality.html
+We confirm the sample first, check the materials when they arrive with us in Foshan, track every order by batch, match the documents your project needs, and re-check on site before installation. Anything that does not match the approved sample is flagged before it is packed. Read the full guide to our quality checks: https://feisenprojects.com/guides/how-we-check-quality.html
 
 ## Can you handle curved walls and columns?
 
-Yes. Flexible soft stone is a thin, light sheet that bends around curves and columns, so it can cover surfaces where a solid slab cannot go. Send us a photo of the wall and we will suggest the right material. Read the soft stone vs real stone guide: https://jefflee2026.github.io/feisen-projects-homepage/guides/soft-stone-vs-real-stone.html
+Yes. Flexible soft stone is a thin, light sheet that bends around curves and columns, so it can cover surfaces where a solid slab cannot go. Send us a photo of the wall and we will suggest the right material. Read the soft stone vs real stone guide: https://feisenprojects.com/guides/soft-stone-vs-real-stone.html
 
 ## How do we talk during the project?
 
@@ -30,4 +30,4 @@ Either. Send your design and a few words about the project on WhatsApp for the f
 
 Ready to start? Send us your design on WhatsApp: https://wa.me/8615980028133
 
-[All insights](https://jefflee2026.github.io/feisen-projects-homepage/#insights) · [Homepage](https://jefflee2026.github.io/feisen-projects-homepage/)
+[All insights](https://feisenprojects.com/#insights) · [Homepage](https://feisenprojects.com/)
