@@ -4,21 +4,21 @@
 
 ## Pages
 
-- https://jefflee2026.github.io/feisen-projects-homepage/ : Homepage — whole-project fit-out services, materials, process and contact. WhatsApp +86 159 8002 8133, email jefflee19971@gmail.com.
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/soft-stone-vs-real-stone.html : Soft stone vs real stone — how to choose for a feature wall.
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/how-we-check-quality.html : How we check materials before they ship — samples, arrival checks, batch tracking, documents and a final check on site.
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/whole-project-process.html : How a whole-project fit-out works, step by step — from your design to opening day.
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/glowing-birch-vs-translucent-concrete.html : Glowing birch vs translucent concrete — two ways to light a wall.
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/faq.html : Frequently asked questions — starting a project, design, quality, curved walls, and how we stay in touch.
+- https://feisenprojects.com/ : Homepage — whole-project fit-out services, materials, process and contact. WhatsApp +86 159 8002 8133, email jefflee19971@gmail.com.
+- https://feisenprojects.com/guides/soft-stone-vs-real-stone.html : Soft stone vs real stone — how to choose for a feature wall.
+- https://feisenprojects.com/guides/how-we-check-quality.html : How we check materials before they ship — samples, arrival checks, batch tracking, documents and a final check on site.
+- https://feisenprojects.com/guides/whole-project-process.html : How a whole-project fit-out works, step by step — from your design to opening day.
+- https://feisenprojects.com/guides/glowing-birch-vs-translucent-concrete.html : Glowing birch vs translucent concrete — two ways to light a wall.
+- https://feisenprojects.com/guides/faq.html : Frequently asked questions — starting a project, design, quality, curved walls, and how we stay in touch.
 
 ## Markdown versions (same content, plain text)
 
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/soft-stone-vs-real-stone.md
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/how-we-check-quality.md
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/whole-project-process.md
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/glowing-birch-vs-translucent-concrete.md
-- https://jefflee2026.github.io/feisen-projects-homepage/guides/faq.md
+- https://feisenprojects.com/guides/soft-stone-vs-real-stone.md
+- https://feisenprojects.com/guides/how-we-check-quality.md
+- https://feisenprojects.com/guides/whole-project-process.md
+- https://feisenprojects.com/guides/glowing-birch-vs-translucent-concrete.md
+- https://feisenprojects.com/guides/faq.md
 
 ## Full index
 
-- https://jefflee2026.github.io/feisen-projects-homepage/llms-full.txt : Expanded index with full descriptions of every page.
+- https://feisenprojects.com/llms-full.txt : Expanded index with full descriptions of every page.
