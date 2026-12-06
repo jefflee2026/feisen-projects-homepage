@@ -17,7 +17,7 @@ project + sourcing in Foshan), 5-step process, contact.
 - Luminous birch is NOT presented as a Feisen exclusive.
 - Photos: MIRROR store, partner materials and Foshan sourcing scenes only.
   Market photos are captioned as sourcing scenes, never as Feisen products.
-- Target market: worldwide; Malaysia first for ad testing, English.
+- Target market: worldwide, English. (Malaysia is the first ad-test market - internal only, never on the public site.)
 
 ## Deploy
 
