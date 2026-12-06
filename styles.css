@@ -126,6 +126,19 @@ p { margin: 0 0 1em; }
 }
 .hero-caption { text-align: center; color: var(--muted); font-size: 0.88rem; margin: 14px 0 0; }
 
+/* Figures (PPT photos used as illustrations) */
+.figure-shot { margin: 28px 0 0; }
+.figure-shot img {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.figure-shot figcaption { color: var(--muted); font-size: 0.92rem; margin-top: 10px; }
+.proof-grid { grid-template-columns: 1fr; }
+@media (min-width: 640px) {
+  .proof-grid { grid-template-columns: 1fr 1fr; }
+}
+
 /* Sections */
 .section { padding: 76px 0; }
 .section-tint { background: var(--bg-soft); }
