@@ -342,3 +342,32 @@ p { margin: 0 0 1em; }
 .site-footer p { margin: 0 0 0.5em; }
 .site-footer strong { color: #f2efe9; }
 .site-footer .fineprint { color: #8a8175; }
+
+/* In-section subheads */
+.subhead {
+  margin-top: 48px;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-size: 1.6rem;
+}
+
+/* Materials index */
+.index-grid {
+  display: grid;
+  gap: 14px;
+  margin-top: 24px;
+}
+@media (min-width: 640px) {
+  .index-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 960px) {
+  .index-grid { grid-template-columns: 1fr 1fr 1fr; }
+}
+.index-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+}
+.index-item h4 { margin: 0 0 0.3em; font-size: 1rem; }
+.index-item p { color: var(--muted); margin: 0; font-size: 0.95rem; }
