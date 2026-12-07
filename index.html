@@ -62,10 +62,68 @@
       </div>
       <p class="hero-note">We work in English, for clients worldwide.</p>
     </div>
-    <figure class="hero-photo">
-      <img src="assets/foshan-market.jpg" alt="China Ceramics City, Foshan — where we source materials">
-      <figcaption class="hero-caption">China Ceramics City, Foshan &mdash; where we source materials</figcaption>
-    </figure>
+    <div class="hero-carousel" id="heroCarousel" aria-roledescription="carousel" aria-label="Materials and spaces we deliver">
+      <div class="hero-slides">
+        <div class="hero-slide is-active" data-slide>
+          <img src="assets/carousel-translucent-cement.jpg" alt="Translucent cement with points of light">
+          <div class="hero-slide-caption">
+            <span class="hero-slide-eyebrow">Material</span>
+            <span class="hero-slide-title">Translucent cement</span>
+            <span class="hero-slide-sub">Light through the wall</span>
+          </div>
+        </div>
+        <div class="hero-slide" data-slide>
+          <img src="assets/carousel-water-ripple-metal.jpg" alt="Water-ripple metal disc on a wall">
+          <div class="hero-slide-caption">
+            <span class="hero-slide-eyebrow">Material</span>
+            <span class="hero-slide-title">Water-ripple metal</span>
+            <span class="hero-slide-sub">Light on metal</span>
+          </div>
+        </div>
+        <div class="hero-slide" data-slide>
+          <img src="assets/carousel-ultra-thin-stone.jpg" alt="Ultra-thin stone in a golden burning-forest finish">
+          <div class="hero-slide-caption">
+            <span class="hero-slide-eyebrow">Material</span>
+            <span class="hero-slide-title">Ultra-thin stone</span>
+            <span class="hero-slide-sub">Stone texture, without the weight</span>
+          </div>
+        </div>
+        <div class="hero-slide" data-slide>
+          <img src="assets/mirror.jpg" alt="MIRROR clothing store interior, delivered as a whole project" style="object-position: center 40%">
+          <div class="hero-slide-caption">
+            <span class="hero-slide-eyebrow">Retail project</span>
+            <span class="hero-slide-title">MIRROR</span>
+            <span class="hero-slide-sub">Clothing store, delivered whole-project</span>
+          </div>
+        </div>
+        <div class="hero-slide" data-slide>
+          <img src="assets/ppt-restaurant-interior.jpg" alt="Restaurant interior with stone and timber finishes">
+          <div class="hero-slide-caption">
+            <span class="hero-slide-eyebrow">Restaurant</span>
+            <span class="hero-slide-title">Restaurant interior</span>
+            <span class="hero-slide-sub">Materials from our partner&rsquo;s range</span>
+          </div>
+        </div>
+        <div class="hero-slide" data-slide>
+          <img src="assets/ppt-stone-villa.jpg" alt="Stone-clad villa exterior with terrace">
+          <div class="hero-slide-caption">
+            <span class="hero-slide-eyebrow">Villa</span>
+            <span class="hero-slide-title">Stone-clad villa</span>
+            <span class="hero-slide-sub">Materials from our partner&rsquo;s range</span>
+          </div>
+        </div>
+        <button class="hero-arrow hero-arrow-prev" type="button" data-prev aria-label="Previous slide">&#8249;</button>
+        <button class="hero-arrow hero-arrow-next" type="button" data-next aria-label="Next slide">&#8250;</button>
+      </div>
+      <div class="hero-dots" role="tablist" aria-label="Choose slide">
+        <button type="button" class="hero-dot is-active" data-goto="0" role="tab" aria-label="Slide 1: Translucent cement" aria-current="true"></button>
+        <button type="button" class="hero-dot" data-goto="1" role="tab" aria-label="Slide 2: Water-ripple metal" aria-current="false"></button>
+        <button type="button" class="hero-dot" data-goto="2" role="tab" aria-label="Slide 3: Ultra-thin stone" aria-current="false"></button>
+        <button type="button" class="hero-dot" data-goto="3" role="tab" aria-label="Slide 4: MIRROR retail project" aria-current="false"></button>
+        <button type="button" class="hero-dot" data-goto="4" role="tab" aria-label="Slide 5: Restaurant interior" aria-current="false"></button>
+        <button type="button" class="hero-dot" data-goto="5" role="tab" aria-label="Slide 6: Stone-clad villa" aria-current="false"></button>
+      </div>
+    </div>
   </section>
 
   <!-- WHAT WE DO -->
@@ -392,6 +450,44 @@
     <p class="fineprint">&copy; 2026 Feisen Projects</p>
   </div>
 </footer>
+<script>
+(function () {
+  var root = document.getElementById('heroCarousel');
+  if (!root) return;
+  var slides = root.querySelectorAll('[data-slide]');
+  var dots = root.querySelectorAll('[data-goto]');
+  var current = 0, timer = null, DELAY = 5000;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(i) {
+    current = (i + slides.length) % slides.length;
+    for (var k = 0; k < slides.length; k++) {
+      slides[k].classList.toggle('is-active', k === current);
+      dots[k].classList.toggle('is-active', k === current);
+      dots[k].setAttribute('aria-current', k === current ? 'true' : 'false');
+    }
+  }
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function start() { if (!reduceMotion) { stop(); timer = setInterval(function () { show(current + 1); }, DELAY); } }
+  root.querySelector('[data-prev]').addEventListener('click', function () { show(current - 1); start(); });
+  root.querySelector('[data-next]').addEventListener('click', function () { show(current + 1); start(); });
+  for (var d = 0; d < dots.length; d++) {
+    dots[d].addEventListener('click', function () { show(+this.getAttribute('data-goto')); start(); });
+  }
+  root.addEventListener('mouseenter', stop);
+  root.addEventListener('mouseleave', start);
+  root.addEventListener('focusin', stop);
+  root.addEventListener('focusout', start);
+  var x0 = null;
+  root.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  root.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) { show(current + (dx < 0 ? 1 : -1)); start(); }
+    x0 = null;
+  }, { passive: true });
+  start();
+})();
+</script>
 
 </body>
 </html>
